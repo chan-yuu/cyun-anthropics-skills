@@ -1,10 +1,10 @@
 # cyun-anthropics-skills
 
-整理自 Anthropic Skills 及相关前端设计、工程工作流技能体系的个人归档仓库，共收录 38 个技能目录，涵盖文档处理、前端与视觉设计、Claude API / MCP 开发、自动化测试、研发工作流、持久化文件规划与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
+整理自 Anthropic Skills 及相关前端设计、工程工作流技能体系的个人归档仓库，共收录 36 个技能目录，涵盖文档处理、前端与视觉设计、文本去 AI 腔、Claude API / MCP 开发、自动化测试、研发工作流、持久化文件规划与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
 
 ---
 
-## 包含的 Skill 列表（共 38 个）
+## 包含的 Skill 列表（共 36 个）
 
 | Skill 名称 | 路径 | 核心功能简介 |
 | :--- | :--- | :--- |
@@ -21,16 +21,14 @@
 | `docx` | `skills/docx` | Word 文档（`.docx`）的创建、读取、编辑、批注与模板处理 |
 | `executing-plans` | `skills/executing-plans` | 在当前会话中按步骤执行实施计划的工作流 |
 | `frontend-design` | `skills/frontend-design` | 高质感、非模板化的前端界面与视觉美学设计指导 |
+| `hallmark` | `skills/hallmark` | 高质感网站与新页面视觉设计、Token 约束与去模板化审查工具套件（v2.0.0） |
+| `humanizer` | `skills/humanizer` | 去除文本中的 AI 写作腔调与套路表达，在不改原意的前提下润色为自然人声（v4.0.0） |
 | `impeccable` | `skills/impeccable` | 前端与移动端（Web/iOS/Android）界面设计、评审、打磨、动效、可访问性与设计系统工具套件（v4.12.0） |
 | `internal-comms` | `skills/internal-comms` | 公司内部沟通材料编写（周报、更新、FAQ、公告等） |
 | `mcp-builder` | `skills/mcp-builder` | 高质量 MCP（Model Context Protocol）服务端设计与构建指南 |
 | `pdf` | `skills/pdf` | PDF 文件读取、文本/表格提取、合并拆分、表单填写与生成 |
 | `planning-with-files` | `skills/planning-with-files` | 基于磁盘 Markdown 文件（`task_plan.md` / `findings.md` / `progress.md`）的多步骤任务持久化规划系统（英文原版） |
-| `planning-with-files-ar` | `skills/planning-with-files-ar` | `planning-with-files` 阿拉伯语版 |
-| `planning-with-files-de` | `skills/planning-with-files-de` | `planning-with-files` 德语版 |
-| `planning-with-files-es` | `skills/planning-with-files-es` | `planning-with-files` 西班牙语版 |
 | `planning-with-files-zh` | `skills/planning-with-files-zh` | `planning-with-files` 简体中文版 |
-| `planning-with-files-zht` | `skills/planning-with-files-zht` | `planning-with-files` 繁体中文版 |
 | `pptx` | `skills/pptx` | PowerPoint 演示文稿（`.pptx` / `.potx`）的创建、解析、修改与排版 |
 | `receiving-code-review` | `skills/receiving-code-review` | 严谨评估并落实代码评审意见，避免盲从与形式化认同 |
 | `requesting-code-review` | `skills/requesting-code-review` | 完成任务或合并前发起结构化代码评审以核验需求达成度 |
