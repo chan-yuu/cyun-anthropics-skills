@@ -1,34 +1,44 @@
 # cyun-anthropics-skills
 
-整理自 Anthropic Skills 及相关前端设计技能体系的个人归档仓库，共收录 22 个技能目录，涵盖文档处理、前端与视觉设计、Claude API / MCP 开发、自动化测试与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
+整理自 Anthropic Skills 及相关前端设计、工程工作流技能体系的个人归档仓库，共收录 32 个技能目录，涵盖文档处理、前端与视觉设计、Claude API / MCP 开发、自动化测试、研发工作流与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
 
 ---
 
-## 包含的 Skill 列表（共 22 个）
+## 包含的 Skill 列表（共 32 个）
 
 | Skill 名称 | 路径 | 核心功能简介 |
 | :--- | :--- | :--- |
 | `academy-guide` | `skills/academy-guide` | 匹配并推荐 Claude Academy 官方学习课程、教程与案例 |
 | `algorithmic-art` | `skills/algorithmic-art` | 基于 p5.js 创建带随机种子和交互参数探索的算法艺术作品 |
 | `audit` | `skills/audit` | 用户自定义的审查（audit）技能占位 |
+| `brainstorming` | `skills/brainstorming` | 创意与功能设计前的头脑风暴与方案收敛工作流 |
 | `brand-guidelines` | `skills/brand-guidelines` | 应用 Anthropic 品牌配色与字体排版规范 |
 | `canvas-design` | `skills/canvas-design` | 基于视觉设计原则生成精美的 PNG / PDF 平面视觉作品 |
 | `claude-api` | `skills/claude-api` | Claude API / Anthropic SDK 开发参考（模型 ID、定价、流式、Tool Use、缓存、MCP、Agents 等） |
 | `discernment-nudge` | `skills/discernment-nudge` | 在实质性建议、方案或分析结尾补充关键追问，辅助核查事实与假设 |
+| `dispatching-parallel-agents` | `skills/dispatching-parallel-agents` | 针对多个无共享状态的独立任务进行并行 Agent 调度 |
 | `doc-coauthoring` | `skills/doc-coauthoring` | 结构化文档协作共创工作流（方案、规范、提案等） |
 | `docx` | `skills/docx` | Word 文档（`.docx`）的创建、读取、编辑、批注与模板处理 |
+| `executing-plans` | `skills/executing-plans` | 在当前会话中按步骤执行实施计划的工作流 |
 | `frontend-design` | `skills/frontend-design` | 高质感、非模板化的前端界面与视觉美学设计指导 |
 | `impeccable` | `skills/impeccable` | 前端与移动端（Web/iOS/Android）界面设计、评审、打磨、动效、可访问性与设计系统工具套件（v4.12.0） |
 | `internal-comms` | `skills/internal-comms` | 公司内部沟通材料编写（周报、更新、FAQ、公告等） |
 | `mcp-builder` | `skills/mcp-builder` | 高质量 MCP（Model Context Protocol）服务端设计与构建指南 |
 | `pdf` | `skills/pdf` | PDF 文件读取、文本/表格提取、合并拆分、表单填写与生成 |
 | `pptx` | `skills/pptx` | PowerPoint 演示文稿（`.pptx` / `.potx`）的创建、解析、修改与排版 |
+| `receiving-code-review` | `skills/receiving-code-review` | 严谨评估并落实代码评审意见，避免盲从与形式化认同 |
+| `requesting-code-review` | `skills/requesting-code-review` | 完成任务或合并前发起结构化代码评审以核验需求达成度 |
 | `skill-creator` | `skills/skill-creator` | 创建、修改、优化并评测 Agent Skill 的完整方法与工具 |
 | `slack-gif-creator` | `skills/slack-gif-creator` | 面向 Slack 优化的动图（GIF）设计与校验工具集 |
+| `subagent-driven-development` | `skills/subagent-driven-development` | 在当前会话中通过子 Agent 驱动执行含独立任务的实施计划 |
+| `systematic-debugging` | `skills/systematic-debugging` | 遇到缺陷、测试失败或异常行为时的系统化根因定位与调试流程 |
 | `template` | `skills/template` | 新建 Skill 的最小起步模板 |
 | `theme-factory` | `skills/theme-factory` | 为幻灯片、文档、报告和网页应用统一视觉主题的工具箱 |
+| `verification-before-completion` | `skills/verification-before-completion` | 宣称完成、修复或通过前强制执行验证命令并核对输出（证据优先） |
 | `web-artifacts-builder` | `skills/web-artifacts-builder` | 使用现代前端技术栈构建复杂多组件 HTML Artifact |
 | `webapp-testing` | `skills/webapp-testing` | 基于 Playwright 对本地 Web 应用进行交互验证与自动化测试 |
+| `writing-plans` | `skills/writing-plans` | 动代码前将多步需求或规格拆解为可执行实施计划 |
+| `writing-skills` | `skills/writing-skills` | 新建、编辑并在部署前验证 Agent Skill 的方法论与规范 |
 | `xlsx` | `skills/xlsx` | 电子表格（`.xlsx`）的创建、数据分析、公式维护与格式化 |
 
 ---
@@ -58,4 +68,4 @@ done
 
 ## 许可说明
 
-各 Skill 子目录中均保留原始 `LICENSE.txt`（Apache License 2.0），具体条款请以对应目录内的许可文件为准。
+各 Skill 子目录中均保留其原始许可文件（如 `LICENSE.txt`），具体条款请以对应目录内的说明为准。
