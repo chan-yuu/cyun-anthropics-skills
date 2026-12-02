@@ -1,20 +1,34 @@
 # cyun-anthropics-skills
 
-整理自 Anthropic Skills 及相关前端设计、工程工作流技能体系的个人归档仓库，共收录 36 个技能目录，涵盖文档处理、前端与视觉设计、文本去 AI 腔、Claude API / MCP 开发、自动化测试、研发工作流、持久化文件规划与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
+整理自 Anthropic Skills 及相关前端设计、内容创作、工程工作流技能体系的个人归档仓库，共收录 51 个技能目录，涵盖文档处理、前端与视觉设计、文章配图/排版/翻译、文本去 AI 腔、Claude API / MCP 开发、自动化测试、研发工作流、持久化文件规划与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
 
 ---
 
-## 包含的 Skill 列表（共 36 个）
+## 包含的 Skill 列表（共 51 个）
 
 | Skill 名称 | 路径 | 核心功能简介 |
 | :--- | :--- | :--- |
 | `academy-guide` | `skills/academy-guide` | 匹配并推荐 Claude Academy 官方学习课程、教程与案例 |
 | `algorithmic-art` | `skills/algorithmic-art` | 基于 p5.js 创建带随机种子和交互参数探索的算法艺术作品 |
 | `audit` | `skills/audit` | 用户自定义的审查（audit）技能占位 |
+| `baoyu-article-illustrator` | `skills/baoyu-article-illustrator` | 分析文章结构并按 Type × Style × Palette 三维策略生成文章配图 |
+| `baoyu-cover-image` | `skills/baoyu-cover-image` | 按 5 个维度（类型/配色/渲染/文字/氛围）生成文章封面图 |
+| `baoyu-diagram` | `skills/baoyu-diagram` | 基于 CSS 自定义属性构建支持深浅色主题切换的专业技术图表 |
+| `baoyu-format-markdown` | `skills/baoyu-format-markdown` | 为纯文本或 Markdown 规范排版（Frontmatter、标题、摘要、加粗、列表与代码块） |
+| `baoyu-image-gen` | `skills/baoyu-image-gen` | 聚合多模型提供商（OpenAI / Google / DashScope / Replicate 等）的 AI 生图工具 |
+| `baoyu-infographic` | `skills/baoyu-infographic` | 21 种版式 × 22 种视觉风格的专业信息图（Infographic）生成 |
+| `baoyu-markdown-to-html` | `skills/baoyu-markdown-to-html` | 将 Markdown 转为适配公众号等场景的样式化 HTML（含代码高亮、公式与 Mermaid 渲染） |
+| `baoyu-podcast-summary` | `skills/baoyu-podcast-summary` | 将播客、访谈与圆桌对话逐字稿提炼为客观、面向读者的结构化摘要 |
+| `baoyu-translate` | `skills/baoyu-translate` | 文章精翻与高质量多语言翻译工作流 |
+| `baoyu-url-to-markdown` | `skills/baoyu-url-to-markdown` | 通过 `baoyu-fetch`（Chrome CDP + 站点适配器）抓取网页、X/Twitter、YouTube 等并转为 Markdown |
+| `baoyu-xhs-images` | `skills/baoyu-xhs-images` | 面向小红书等平台的多图信息卡片系列生成（12 种画风、8 种版式、3 套配色） |
+| `baoyu-youtube-transcript` | `skills/baoyu-youtube-transcript` | 按 URL / Video ID 下载 YouTube 字幕逐字稿与封面图，支持多语言、章节与说话人识别 |
 | `brainstorming` | `skills/brainstorming` | 创意与功能设计前的头脑风暴与方案收敛工作流 |
 | `brand-guidelines` | `skills/brand-guidelines` | 应用 Anthropic 品牌配色与字体排版规范 |
+| `build-mcp-server` | `skills/build-mcp-server` | 构建 MCP Server 并将外部 API / 工具封装暴露给 Claude 的开发指南 |
 | `canvas-design` | `skills/canvas-design` | 基于视觉设计原则生成精美的 PNG / PDF 平面视觉作品 |
 | `claude-api` | `skills/claude-api` | Claude API / Anthropic SDK 开发参考（模型 ID、定价、流式、Tool Use、缓存、MCP、Agents 等） |
+| `claude-md-improver` | `skills/claude-md-improver` | 扫描、审查并持续优化代码仓库中的 `CLAUDE.md` 指令文档 |
 | `discernment-nudge` | `skills/discernment-nudge` | 在实质性建议、方案或分析结尾补充关键追问，辅助核查事实与假设 |
 | `dispatching-parallel-agents` | `skills/dispatching-parallel-agents` | 针对多个无共享状态的独立任务进行并行 Agent 调度 |
 | `doc-coauthoring` | `skills/doc-coauthoring` | 结构化文档协作共创工作流（方案、规范、提案等） |
@@ -29,6 +43,7 @@
 | `pdf` | `skills/pdf` | PDF 文件读取、文本/表格提取、合并拆分、表单填写与生成 |
 | `planning-with-files` | `skills/planning-with-files` | 基于磁盘 Markdown 文件（`task_plan.md` / `findings.md` / `progress.md`）的多步骤任务持久化规划系统（英文原版） |
 | `planning-with-files-zh` | `skills/planning-with-files-zh` | `planning-with-files` 简体中文版 |
+| `playground` | `skills/playground` | 生成自包含单文件交互式 HTML Playground，支持可视化控件配置与实时预览 |
 | `pptx` | `skills/pptx` | PowerPoint 演示文稿（`.pptx` / `.potx`）的创建、解析、修改与排版 |
 | `receiving-code-review` | `skills/receiving-code-review` | 严谨评估并落实代码评审意见，避免盲从与形式化认同 |
 | `requesting-code-review` | `skills/requesting-code-review` | 完成任务或合并前发起结构化代码评审以核验需求达成度 |
