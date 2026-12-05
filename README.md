@@ -1,10 +1,10 @@
 # cyun-anthropics-skills
 
-整理自 Anthropic Skills 及相关前端设计、内容创作、工程工作流技能体系的个人归档仓库，共收录 51 个技能目录，涵盖文档处理、前端与视觉设计、文章配图/排版/翻译、文本去 AI 腔、Claude API / MCP 开发、自动化测试、研发工作流、持久化文件规划与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
+整理自 Anthropic Skills 及相关前端设计、内容创作、浏览器/桌面操控与工程工作流技能体系的个人归档仓库，共收录 63 个技能目录，涵盖文档处理、前端与视觉设计、文章配图/排版/翻译、文本去 AI 腔、Claude API / MCP 开发、浏览器与桌面交互、Google Workspace、Orca 编排、自动化测试、研发工作流、持久化文件规划与 Skill 制作等常用能力，兼容 Antigravity、Claude Code、Codex、Cursor 及 `npx skills`。
 
 ---
 
-## 包含的 Skill 列表（共 51 个）
+## 包含的 Skill 列表（共 63 个）
 
 | Skill 名称 | 路径 | 核心功能简介 |
 | :--- | :--- | :--- |
@@ -26,20 +26,32 @@
 | `brainstorming` | `skills/brainstorming` | 创意与功能设计前的头脑风暴与方案收敛工作流 |
 | `brand-guidelines` | `skills/brand-guidelines` | 应用 Anthropic 品牌配色与字体排版规范 |
 | `build-mcp-server` | `skills/build-mcp-server` | 构建 MCP Server 并将外部 API / 工具封装暴露给 Claude 的开发指南 |
+| `built-in-browser` | `skills/built-in-browser` | Claude 桌面端内置浏览器面板（in-app browser）交互与操作规范 |
 | `canvas-design` | `skills/canvas-design` | 基于视觉设计原则生成精美的 PNG / PDF 平面视觉作品 |
+| `chrome-browser` | `skills/chrome-browser` | Claude in Chrome 扩展（`mcp__claude-in-chrome__*`）网页操作指南 |
 | `claude-api` | `skills/claude-api` | Claude API / Anthropic SDK 开发参考（模型 ID、定价、流式、Tool Use、缓存、MCP、Agents 等） |
 | `claude-md-improver` | `skills/claude-md-improver` | 扫描、审查并持续优化代码仓库中的 `CLAUDE.md` 指令文档 |
+| `computer-use` | `skills/computer-use` | 控制本地桌面应用（Notes、Finder、系统设置等）的交互行为规范 |
+| `deep-research` | `skills/deep-research` | 跨多信息源深度调研、方案对比分析与结构化报告撰写工作流 |
 | `discernment-nudge` | `skills/discernment-nudge` | 在实质性建议、方案或分析结尾补充关键追问，辅助核查事实与假设 |
 | `dispatching-parallel-agents` | `skills/dispatching-parallel-agents` | 针对多个无共享状态的独立任务进行并行 Agent 调度 |
 | `doc-coauthoring` | `skills/doc-coauthoring` | 结构化文档协作共创工作流（方案、规范、提案等） |
+| `docs` | `skills/docs` | Claude 可协作共享文档连接器（Docs）的创建与编辑路由规范 |
 | `docx` | `skills/docx` | Word 文档（`.docx`）的创建、读取、编辑、批注与模板处理 |
 | `executing-plans` | `skills/executing-plans` | 在当前会话中按步骤执行实施计划的工作流 |
 | `frontend-design` | `skills/frontend-design` | 高质感、非模板化的前端界面与视觉美学设计指导 |
+| `google-workspace` | `skills/google-workspace` | Google Drive、Docs、Sheets、Slides 连接器文件创建编辑规范与辅助脚本 |
 | `hallmark` | `skills/hallmark` | 高质感网站与新页面视觉设计、Token 约束与去模板化审查工具套件（v2.0.0） |
 | `humanizer` | `skills/humanizer` | 去除文本中的 AI 写作腔调与套路表达，在不改原意的前提下润色为自然人声（v4.0.0） |
 | `impeccable` | `skills/impeccable` | 前端与移动端（Web/iOS/Android）界面设计、评审、打磨、动效、可访问性与设计系统工具套件（v4.12.0） |
+| `import-memory` | `skills/import-memory` | 将其他 AI 助手导出的记忆以对话式、增量方式导入 Claude 记忆 |
 | `internal-comms` | `skills/internal-comms` | 公司内部沟通材料编写（周报、更新、FAQ、公告等） |
 | `mcp-builder` | `skills/mcp-builder` | 高质量 MCP（Model Context Protocol）服务端设计与构建指南 |
+| `morning` | `skills/morning` | 将每日晨报渲染为样式化 HTML Artifact，或配置工作日定时晨报任务 |
+| `orca-cli` | `skills/orca-cli` | 通过 `orca` CLI 管理 Orca worktree、终端、仓库、自动化及内置浏览器 |
+| `orca-computer-use` | `skills/orca-computer-use` | 通过 `orca computer` 在后台驱动本地原生应用与外部浏览器 GUI |
+| `orca-linear` | `skills/orca-linear` | 通过 Orca CLI 处理 Linear 工单状态流转、检索、PR 关联与评论 |
+| `orchestration` | `skills/orchestration` | 在独立 Orca worker Agent 中分派、并行编排与回收多任务开发结果 |
 | `pdf` | `skills/pdf` | PDF 文件读取、文本/表格提取、合并拆分、表单填写与生成 |
 | `planning-with-files` | `skills/planning-with-files` | 基于磁盘 Markdown 文件（`task_plan.md` / `findings.md` / `progress.md`）的多步骤任务持久化规划系统（英文原版） |
 | `planning-with-files-zh` | `skills/planning-with-files-zh` | `planning-with-files` 简体中文版 |
